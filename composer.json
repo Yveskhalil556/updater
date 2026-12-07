@@ -1,0 +1,39 @@
+{
+    "name": "yveskhalil556/updater",
+    "description": "One-click updates for Laravel apps from the browser: GitHub releases, a JSON feed or an uploaded zip, with backups, maintenance mode, migrations, a live progress screen and automatic rollback.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "updater", "self-update", "auto update", "deployment", "rollback"],
+    "homepage": "https://github.com/Yveskhalil556/updater",
+    "authors": [
+        {
+            "name": "yveskhalil556",
+            "homepage": "https://github.com/Yveskhalil556"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-zip": "*",
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/console": "^11.0|^12.0",
+        "illuminate/database": "^11.0|^12.0",
+        "illuminate/http": "^11.0|^12.0",
+        "illuminate/process": "^11.0|^12.0",
+        "illuminate/routing": "^11.0|^12.0",
+        "illuminate/view": "^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Yveskhalil556\\Updater\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Yveskhalil556\\Updater\\UpdaterServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
